@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/hikicrash/guestbook:v1
+          image: ghcr.io/hikicrash/guestbook:6bd9397
           ports:
             - containerPort: 5000
           envFrom:
